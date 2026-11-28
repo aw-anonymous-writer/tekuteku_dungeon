@@ -1,0 +1,126 @@
+:root {
+  --ink: #1a1614;
+  --paper: #f5f0e8;
+  --iris: #5c4d7a;
+  --iris-soft: #a89bc4;
+  --muted: #6f6660;
+  --line: #e4ddd2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Iowan Old Style", serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.id {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: var(--iris);
+  margin: 0 0 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+}
+
+.sub {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.catch {
+  margin: 1.5rem 0 0;
+  font-size: 1rem;
+  color: #3d3530;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: var(--iris);
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.chars {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.chars h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.chars p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.cta {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.cta a {
+  display: inline-block;
+  padding: 0.7rem 1.8rem;
+  border: 1px solid var(--iris);
+  color: var(--iris);
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  font-size: 0.9rem;
+}
+
+.cta a:hover {
+  background: rgba(92, 77, 122, 0.06);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.8rem;
+}
+
+footer a {
+  color: var(--muted);
+  text-decoration: none;
+}
