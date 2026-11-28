@@ -1,46 +1,44 @@
 :root {
+  --bg: #f8f4ee;
+  --bg-card: #ffffff;
   --ink: #1a1614;
-  --paper: #f5f0e8;
-  --iris: #5c4d7a;
-  --iris-soft: #a89bc4;
+  --iris: #6b5b95;
+  --iris-light: #b8a9d4;
+  --accent: #e07a5f;
   --muted: #6f6660;
-  --line: #e4ddd2;
+  --line: #e8e0d5;
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Iowan Old Style", serif;
-  background: var(--paper);
+  font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+  background: var(--bg);
   color: var(--ink);
-  line-height: 1.8;
+  line-height: 1.75;
 }
 
-.wrap {
-  max-width: 680px;
-  margin: 0 auto;
-  padding: 4rem 1.5rem 3rem;
-}
-
-header {
+.hero {
   text-align: center;
-  margin-bottom: 3rem;
+  padding: 4rem 1.5rem 3rem;
+  background: linear-gradient(180deg, #f0e8ff 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--line);
 }
 
 .id {
   font-size: 0.75rem;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.25em;
   color: var(--iris);
   margin: 0 0 1rem;
 }
 
 h1 {
   margin: 0;
-  font-size: 1.7rem;
-  font-weight: 500;
-  line-height: 1.4;
-  letter-spacing: 0.04em;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
 }
 
 .sub {
@@ -50,49 +48,83 @@ h1 {
 }
 
 .catch {
-  margin: 1.5rem 0 0;
-  font-size: 1rem;
+  margin: 1.2rem 0 0;
+  font-size: 1.05rem;
   color: #3d3530;
+  font-weight: 500;
+}
+
+.hero-links {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+}
+
+.hero-links a {
+  color: var(--iris);
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--iris-light);
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
 }
 
 section {
-  margin-bottom: 2.5rem;
+  margin-bottom: 2.8rem;
 }
 
 h2 {
-  font-size: 1rem;
-  font-weight: 500;
-  letter-spacing: 0.15em;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   color: var(--iris);
   margin: 0 0 1rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--iris-light);
 }
 
 .chars {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1.2rem;
+}
+
+.chars article {
+  background: var(--bg-card);
+  padding: 1.2rem 1.4rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  box-shadow: 0 2px 8px rgba(107, 91, 149, 0.06);
 }
 
 .chars h3 {
   margin: 0 0 0.3rem;
-  font-size: 1rem;
-  font-weight: 500;
+  font-size: 1.05rem;
 }
 
-.chars p {
+.role {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  color: var(--iris);
+}
+
+.chars p:last-child {
   margin: 0;
   font-size: 0.95rem;
 }
 
-ul {
+.highlights {
   margin: 0;
   padding-left: 1.2rem;
 }
 
-li {
-  margin-bottom: 0.5rem;
+.highlights li {
+  margin-bottom: 0.6rem;
 }
 
 .cta {
@@ -100,24 +132,26 @@ li {
   margin-top: 3rem;
 }
 
-.cta a {
+.btn {
   display: inline-block;
-  padding: 0.7rem 1.8rem;
-  border: 1px solid var(--iris);
-  color: var(--iris);
+  padding: 0.75rem 2rem;
+  background: var(--iris);
+  color: white;
   text-decoration: none;
-  letter-spacing: 0.1em;
-  font-size: 0.9rem;
+  border-radius: 8px;
+  letter-spacing: 0.08em;
+  font-size: 0.95rem;
 }
 
-.cta a:hover {
-  background: rgba(92, 77, 122, 0.06);
+.btn:hover {
+  background: #5a4a80;
 }
 
 footer {
   text-align: center;
   padding: 2rem;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
+  border-top: 1px solid var(--line);
 }
 
 footer a {
