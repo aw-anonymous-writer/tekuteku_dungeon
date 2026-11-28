@@ -4,6 +4,7 @@ const MENU_HTML = `
   <a href="characters.html" data-page="characters">登場人物</a>
   <a href="world.html" data-page="world">世界観</a>
   <a href="skills.html" data-page="skills">固有スキル</a>
+  <a href="academy.html" data-page="academy">探索者学園</a>
   <a href="faq.html" data-page="faq">FAQ</a>
   <a href="https://aw-anonymous-writer.github.io">作家サイト</a>
 </nav>
