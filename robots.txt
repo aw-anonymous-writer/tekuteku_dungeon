@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://aw-anonymous-writer.github.io/tekuteku_dungeon/sitemap.xml
